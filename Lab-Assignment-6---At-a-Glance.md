@@ -6,10 +6,10 @@ Lab Assignment 6 is a Virtual Reality App which works with any VR viewer and use
 
 The treasure hunt is a game for the Google Cardboard which demonstrates the following core features of the google VR SDK. 
 
-    1. Binocular rendering: A split-screen view for each eye in VR.
-    2. Spatial audio: Sound seems to come from specific areas of the VR world.
-    3. Head movement tracking: The VR world view updates as the user move their head.
-    4. Trigger input: The user can interact with the VR world by pressing a button.
+      1. Binocular rendering: A split-screen view for each eye in VR.
+      2. Spatial audio: Sound seems to come from specific areas of the VR world.
+      3. Head movement tracking: The VR world view updates as the user move their head.
+      4. Trigger input: The user can interact with the VR world by pressing a button.
 
 This VR application cannot be run on an emulator. It needs to be connected to a phone. The screen is split into two screens to view from a cardboard. 
 
